@@ -1,15 +1,12 @@
-#+OPTIONS: toc:t
+* Table of contents                                                   :TOC@2:
+ - [[#1-how-to-use-this-document][1 How To Use This Document]]
+ - [[#2-license][2 License]]
+
 * 1 How To Use This Document
-:PROPERTIES:
-:CUSTOM_ID: HowToUseThisDocument
-:END:
 
 This document assumes you've had some exposure to org-mode already so
 concepts like the agenda, capture mode, etc. won't be completely
 foreign to you.
 * 2 License
-:PROPERTIES:
-:CUSTOM_ID: License
-:END:
 
 GPLv2
