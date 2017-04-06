@@ -1,4 +1,4 @@
-#+OPTIONS: toc:t  ^:nil author:nil num:2
+#+OPTIONS: toc:t
 * 1 How To Use This Document
 :PROPERTIES:
 :CUSTOM_ID: HowToUseThisDocument
