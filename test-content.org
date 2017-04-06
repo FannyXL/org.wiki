@@ -1,43 +1,4 @@
-#+OPTIONS:   toc:3 \n:nil @:t ::t |:t ^:nil -:t f:t *:t <:nil
-#+OPTIONS:   TeX:t LaTeX:nil skip:nil d:nil todo:t pri:nil tags:not-in-toc
-* Table of contents
-
-+ 1. [[#HowToUseThisDocument][How To Use This Document]]
-+ 2. License
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
-+ 3. item
+#+OPTIONS: toc:t  ^:nil author:nil num:2
 * 1 How To Use This Document
 :PROPERTIES:
 :CUSTOM_ID: HowToUseThisDocument
@@ -46,3 +7,9 @@
 This document assumes you've had some exposure to org-mode already so
 concepts like the agenda, capture mode, etc. won't be completely
 foreign to you.
+* License
+:PROPERTIES:
+:CUSTOM_ID: License
+:END:
+
+GPLv2
